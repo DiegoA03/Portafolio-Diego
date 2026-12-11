@@ -11,6 +11,12 @@ export const CANCIONES = [
     audio: '/musica/psmne.mp3',
     portada: '/musica/psmne.png'
   },
+    {
+    nombre: 'Atencion',
+    artista: 'Ivan cornejo',
+    audio: '/musica/atencion.mp3',
+    portada: '/musica/atencion.png'
+  },
   {
     nombre: 'Superstart',
     artista: 'Blessed',
